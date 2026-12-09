@@ -2,21 +2,28 @@
 
 <p align="center">
   <b>MSc Data Science @ CHRIST (Deemed to be University), Bengaluru</b><br>
-  I build NLP, retrieval-augmented and generative AI systems, with a soft spot for Malayalam and code-mixed language.
+  I turn data and models into working products: from NLP and generative AI to explainable decision systems,
+  computer vision, recommender systems and full-stack ML web apps.
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-NLP%20%C2%B7%20RAG%20%C2%B7%20GenAI-0E1A2F?style=for-the-badge" alt="Focus: NLP, RAG, GenAI">
+  <img src="https://img.shields.io/badge/Machine%20Learning-0E1A2F?style=for-the-badge" alt="Machine Learning">
+  <img src="https://img.shields.io/badge/NLP-22365A?style=for-the-badge" alt="NLP">
+  <img src="https://img.shields.io/badge/Generative%20AI-0F766E?style=for-the-badge" alt="Generative AI">
+  <img src="https://img.shields.io/badge/Computer%20Vision-B4475A?style=for-the-badge" alt="Computer Vision">
   <img src="https://img.shields.io/badge/Based%20in-Bengaluru-B8892D?style=for-the-badge" alt="Based in Bengaluru">
 </p>
 
 ---
 
-### 🔭 What I'm working on
+### 🧭 What I do
 
-- **Multilingual RAG for Indian languages**: retrieval and answer generation that works for English, Malayalam script and Manglish
-- **Trustworthy AI**: models that explain their evidence, report calibrated uncertainty and learn from outcomes
-- **Applied generative AI**: fine-tuning language models and diffusion models for domain-specific content
+- 🗣️ **Natural language processing**: multilingual RAG for English, Malayalam and Manglish, sentiment analysis, text classification
+- 🎨 **Generative AI**: fine-tuning GPT-2 and BERT, building VAEs, GANs and diffusion models, Stable Diffusion with CLIP
+- 🛡️ **Trustworthy and explainable AI**: decision engines that show their evidence, calibrate uncertainty and learn from outcomes
+- 👁️ **Computer vision**: real-time hand tracking and gesture interaction in the browser with MediaPipe
+- 🎯 **Recommender systems**: hybrid content-based and collaborative filtering with matrix factorisation
+- 🌐 **ML apps end to end**: Streamlit, FastAPI and Django front ends, Docker, CI with GitHub Actions
 
 ---
 
